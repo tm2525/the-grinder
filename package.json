@@ -1,0 +1,10 @@
+{
+  "name": "the-grinder",
+  "version": "1.0.0",
+  "description": "Offline hybrid workout generator with per-round weight logging and progress charts",
+  "private": true,
+  "scripts": {
+    "check": "for f in js/*.js; do node --check \"$f\" || exit 1; done && echo 'All JS files OK'",
+    "serve": "npx serve ."
+  }
+}
